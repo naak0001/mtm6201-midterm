@@ -1,0 +1,494 @@
+```css
+:root {
+  --white: #ffffff;
+  --black: #000000;
+  --gold: #d69e3d;
+  --dark-gold: #966f2c;
+  --page-bg: #f3f0e9;
+  --heading-font: "Lato", sans-serif;
+  --body-font: "Karla", sans-serif;
+  --max-width: 1200px;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--black);
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.main-nav {
+  font-family: var(--heading-font);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.75rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 1.375rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.wrapper {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+.section-heading {
+  margin-bottom: 2rem;
+}
+
+.section-heading-center {
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--gold);
+  font-family: var(--heading-font);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background: var(--white);
+  color: var(--black);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid transparent;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-3px);
+}
+
+.button-light {
+  background: var(--white);
+  color: var(--black);
+}
+
+.button-light:hover,
+.button-light:focus-visible {
+  background: var(--gold);
+}
+
+.button-dark {
+  background: var(--black);
+  color: var(--white);
+}
+
+.button-dark:hover,
+.button-dark:focus-visible {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.button-outline {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.button-outline:hover,
+.button-outline:focus-visible {
+  background: var(--white);
+  color: var(--black);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.site-header {
+  position: absolute;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  padding: 1rem 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-logo {
+  width: 170px;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.main-nav a {
+  color: var(--white);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: var(--gold);
+}
+
+.nav-list > li + li {
+  margin-left: 0.25rem;
+}
+
+.hero {
+  position: relative;
+  min-height: 650px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--white);
+  text-align: center;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  padding-top: 6rem;
+  animation: hero-fade 1s ease-out both;
+}
+
+.hero-content p {
+  max-width: 650px;
+  margin: 1.25rem auto 2rem;
+}
+
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.experience-section {
+  padding: 4rem 0;
+}
+
+.coffee-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.coffee-gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.coffee-gallery .gallery-main {
+  grid-column: 1 / -1;
+  height: 320px;
+}
+
+.coffee-gallery img:nth-child(n + 2) {
+  min-height: 180px;
+}
+
+.visit-section {
+  padding: 1rem 0 5rem;
+}
+
+.visit-grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.visit-card {
+  text-align: center;
+}
+
+.visit-icon {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 1rem;
+}
+
+.visit-card h3 {
+  margin-bottom: 0.65rem;
+}
+
+.visit-card p {
+  max-width: 360px;
+  margin-inline: auto;
+}
+
+.featured-links {
+  display: grid;
+}
+
+.feature-card {
+  position: relative;
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 2rem;
+  background-image: url("../images/coffee-shop.jpeg");
+  background-position: center;
+  background-size: cover;
+  color: var(--white);
+  text-align: center;
+}
+
+.feature-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.52);
+}
+
+.feature-content {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+}
+
+.feature-content h2 {
+  margin-bottom: 1.5rem;
+  color: var(--white);
+}
+
+.about-section {
+  padding: 5rem 0;
+}
+
+.about-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.about-image img {
+  width: 100%;
+  min-height: 380px;
+  object-fit: cover;
+}
+
+.about-text h2 {
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+}
+
+.about-text .button {
+  margin-top: 0.5rem;
+}
+
+.testimonials-section {
+  padding: 5rem 0;
+  background: var(--black);
+  color: var(--white);
+}
+
+.testimonials-section h2 {
+  max-width: 650px;
+}
+
+.testimonials-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.testimonial-card {
+  position: relative;
+  min-height: 440px;
+  overflow: hidden;
+}
+
+.testimonial-card > img {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: transform 0.4s ease;
+}
+
+.testimonial-card:hover > img {
+  transform: scale(1.05);
+}
+
+.testimonial-text {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1.5rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
+}
+
+.testimonial-text blockquote {
+  margin-bottom: 1rem;
+}
+
+.customer-name {
+  color: var(--gold);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.site-footer {
+  padding: 2rem 0;
+  border-top: 1px solid #333333;
+  background: var(--black);
+  color: var(--white);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 2.375rem;
+  }
+
+  h3 {
+    font-size: 1.75rem;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .coffee-gallery {
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(2, 220px);
+  }
+
+  .coffee-gallery img {
+    height: 100%;
+  }
+
+  .coffee-gallery .gallery-main {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    height: 100%;
+  }
+
+  .visit-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .featured-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-card {
+    min-height: 410px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  h1 {
+    font-size: 3.875rem;
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+
+  h3 {
+    font-size: 2rem;
+  }
+
+  .hero {
+    min-height: 700px;
+  }
+
+  .experience-section,
+  .about-section,
+  .testimonials-section {
+    padding-block: 6rem;
+  }
+
+  .visit-section {
+    padding-bottom: 6rem;
+  }
+
+  .coffee-gallery {
+    grid-template-rows: repeat(2, 240px);
+  }
+
+  .feature-card {
+    min-height: 430px;
+  }
+}
+```
