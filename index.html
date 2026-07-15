@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,41 +7,56 @@
 
   <title>My Coffee House</title>
 
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link
     href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Lato:wght@400;700;900&display=swap"
     rel="stylesheet"
   >
 
+  <!-- Stylesheets -->
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
 
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Skip link for keyboard users -->
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
 
+  <!-- Header -->
   <header class="site-header">
     <div class="wrapper header-inner">
 
       <a
-        class="logo-link"
         href="index.html"
+        class="logo-link"
         aria-label="My Coffee House homepage"
       >
         <img
-          class="site-logo"
           src="images/my-coffee-shop-logo.svg"
           alt="My Coffee House logo"
+          class="site-logo"
         >
       </a>
 
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#locations">Locations</a></li>
+          <li>
+            <a href="#about">About Us</a>
+          </li>
+
+          <li>
+            <a href="#menu">Menu</a>
+          </li>
+
+          <li>
+            <a href="#locations">Locations</a>
+          </li>
         </ul>
       </nav>
 
@@ -50,23 +65,27 @@
 
   <main id="main-content">
 
+    <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
+
       <img
-        class="hero-image"
         src="images/hero-background.jpeg"
         srcset="
-          images/hero-background-640.jpg 640w,
-          images/hero-background-960.jpg 960w,
-          images/hero-background-1600.jpg 1600w
+          images/hero-background-640.jpeg 640w,
+          images/hero-background-960.jpeg 960w,
+          images/hero-background-1600.jpeg 1600w
         "
         sizes="100vw"
         alt="Barista serving a customer inside My Coffee House"
+        class="hero-image"
       >
 
       <div class="hero-overlay" aria-hidden="true"></div>
 
       <div class="wrapper hero-content">
-        <h1 id="hero-title">Experience Coffee Like Never Before</h1>
+        <h1 id="hero-title">
+          Experience Coffee Like Never Before
+        </h1>
 
         <p>
           We craft more than beverages; we curate memories, one flavourful
@@ -74,27 +93,34 @@
           in your coffee story.
         </p>
 
-        <a class="button button-light" href="#menu">
-          Explore Our Menu
+        <a href="#menu" class="button button-light">
+          Explore our menu
         </a>
       </div>
+
     </section>
 
-    <section class="experience-section" aria-labelledby="experience-title">
+    <!-- Coffee experience -->
+    <section
+      class="experience-section"
+      aria-labelledby="experience-title"
+    >
       <div class="wrapper">
 
         <div class="section-heading">
           <p class="eyebrow">Welcome to My Coffee House</p>
+
           <h2 id="experience-title">
-            Experience a New Way to Taste Coffee
+            Experience A New Way To Taste Coffee
           </h2>
         </div>
 
         <div class="coffee-gallery">
+
           <img
-            class="gallery-main"
             src="images/latte.jpeg"
             alt="Milk being poured into a cup of coffee"
+            class="gallery-main"
           >
 
           <img
@@ -114,13 +140,14 @@
 
           <img
             src="images/smiling-employee.jpeg"
-            alt="Smiling employee working behind the counter"
+            alt="Smiling coffee shop employee"
           >
-        </div>
 
+        </div>
       </div>
     </section>
 
+    <!-- Why visit us -->
     <section class="visit-section" aria-labelledby="visit-title">
       <div class="wrapper">
 
@@ -133,10 +160,10 @@
 
           <article class="visit-card">
             <img
-              class="visit-icon"
               src="images/fair-trade.svg"
               alt=""
               aria-hidden="true"
+              class="visit-icon"
             >
 
             <h3>Fair Trade Coffee</h3>
@@ -150,26 +177,26 @@
 
           <article class="visit-card">
             <img
-              class="visit-icon"
               src="images/local-baked-goods.svg"
               alt=""
               aria-hidden="true"
+              class="visit-icon"
             >
 
             <h3>Local Baked Goods</h3>
 
             <p>
               We use local products to bake our goods and bring in a variety
-              of treats from local bakers within our community.
+              of treats from local bakers with our community.
             </p>
           </article>
 
           <article class="visit-card">
             <img
-              class="visit-icon"
               src="images/made-with-love.svg"
               alt=""
               aria-hidden="true"
+              class="visit-icon"
             >
 
             <h3>Made With Love</h3>
@@ -185,6 +212,7 @@
       </div>
     </section>
 
+    <!-- Menu and locations -->
     <section
       class="featured-links"
       aria-label="Menu and coffee shop locations"
@@ -195,10 +223,11 @@
 
         <div class="feature-content">
           <p class="eyebrow">Our Menu</p>
+
           <h2>Explore What We Have to Offer You</h2>
 
-          <a class="button button-light" href="#">
-            Explore Our Menu
+          <a href="#" class="button button-light">
+            Explore our menu
           </a>
         </div>
       </article>
@@ -208,9 +237,10 @@
 
         <div class="feature-content">
           <p class="eyebrow">Locations</p>
+
           <h2>Find Your Nearest Coffee Shop</h2>
 
-          <a class="button button-outline" href="#">
+          <a href="#" class="button button-outline">
             View Locations
           </a>
         </div>
@@ -218,18 +248,24 @@
 
     </section>
 
-    <section class="about-section" id="about" aria-labelledby="about-title">
+    <!-- About -->
+    <section
+      class="about-section"
+      id="about"
+      aria-labelledby="about-title"
+    >
       <div class="wrapper about-grid">
 
         <div class="about-image">
           <img
             src="images/about-us.jpeg"
-            alt="Two baristas preparing coffee"
+            alt="Two baristas preparing coffee inside My Coffee House"
           >
         </div>
 
         <div class="about-text">
           <p class="eyebrow">About Us</p>
+
           <h2 id="about-title">Read Our Story</h2>
 
           <p>
@@ -248,12 +284,15 @@
             those seeking a cozy workspace.
           </p>
 
-          <a class="button button-dark" href="#">Learn More</a>
+          <a href="#" class="button button-dark">
+            Learn more
+          </a>
         </div>
 
       </div>
     </section>
 
+    <!-- Testimonials -->
     <section
       class="testimonials-section"
       aria-labelledby="testimonials-title"
@@ -262,6 +301,7 @@
 
         <div class="section-heading">
           <p class="eyebrow">Testimonials</p>
+
           <h2 id="testimonials-title">
             What Our Customers Say About Us
           </h2>
@@ -272,7 +312,7 @@
           <article class="testimonial-card">
             <img
               src="images/testimonial-1.jpeg"
-              alt="Jane drinking coffee"
+              alt="Customer enjoying coffee inside My Coffee House"
             >
 
             <div class="testimonial-text">
@@ -288,7 +328,7 @@
           <article class="testimonial-card">
             <img
               src="images/testimonial-2.jpeg"
-              alt="Scott working on his laptop"
+              alt="Customer working on a laptop inside My Coffee House"
             >
 
             <div class="testimonial-text">
@@ -304,7 +344,7 @@
           <article class="testimonial-card">
             <img
               src="images/testimonial-3.jpeg"
-              alt="Susie enjoying a coffee drink"
+              alt="Customer enjoying a cold coffee drink"
             >
 
             <div class="testimonial-text">
@@ -323,6 +363,7 @@
 
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="wrapper">
       <p>&copy; My Coffee House 2026</p>
@@ -331,4 +372,5 @@
 
 </body>
 </html>
-```
+
+
